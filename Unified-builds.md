@@ -34,6 +34,6 @@ AGS2Client.SetAchievementAchieved("ACHIEVEMENT_01");
 
 You will still need to rebuild your project when changing between plugins, but you won't have to duplicate your calls to set achievements. Just make sure that on the Steamworks or GOG Galaxy backend websites that your achievements have the same name!
 
-#### **Disjoint builds**
+#### **Disjoint builds**<a href="" name="Disjoint builds"></a>
 
 You may find that you *don't* want the unified builds. For this reason, disjoint builds of the plugins are provided, which still use the original client name in your game scripts. This is useful for existing projects which used AGSteam before the AGS2Client interface was introduced, or if you have your Steam and Galaxy achievements set up with different names and need to discern between them. GOG Galaxy "Crossplay" may also be a reason to use the disjoint builds, if you want to let players obtain achievements in both Steam and GOG Galaxy at the same time.
