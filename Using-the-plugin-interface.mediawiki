@@ -6,7 +6,7 @@ __TOC__
 
 ===GetAverageRateStat===
 
-*float AGS2Client.GetAverageRateStat(const string name)*
+''float AGS2Client.GetAverageRateStat(const string name)''
 
 Returns the value of the average rate stat with the specified name.
 
