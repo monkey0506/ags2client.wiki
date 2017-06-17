@@ -78,15 +78,15 @@ Sets the value of the int stat with the specified name. Returns ''false'' if the
 
 Updates the average rate stat with the specified name with the specified session data. Returns ''false'' if there was an error returned by the client.
 
-===UploadScore===
+==UploadScore==
 
 ''bool AGS2Client.UploadScore(int score)''
 
 Uploads the specified score to your game's leaderboards. Returns ''false'' if there was an error returned by the client.
 
-==Properties==
+=Properties=
 
-===CurrentLeaderboardName===
+==CurrentLeaderboardName==
 
 ''readonly String AGS2Client.CurrentLeaderboardName''
 
@@ -96,13 +96,13 @@ Returns the name of the currently loaded leaderboard, or ''null'' if no leaderbo
 
 ''NOTE:'' Do not confuse this with the LeaderboardNames array. This property refers to the name of the leaderboard itself.
 
-===Initialized===
+==Initialized==
 
 ''readonly bool AGS2Client.Initialized''
 
 Returns whether the client is properly initialized. No other functions will work if the client has failed to initialize.
 
-===LeaderboardCount===
+==LeaderboardCount==
 
 ''readonly int AGS2Client.LeaderboardCount''
 
@@ -110,7 +110,7 @@ Returns the number of entries populated in the current leaderboard. The maximum 
 
 ''NOTE:'' You must call RequestLeaderboard to populate leaderboard data first.
 
-===LeaderboardNames===
+==LeaderboardNames==
 
 ''readonly String AGS2Client.LeaderboardNames[int index]''
 
@@ -120,7 +120,7 @@ Returns the name of the specified entry from the leaderboard. Indexes are from z
 
 ''NOTE:'' Do not confuse this with the CurrentLeaderboardName property. This array refers to the names that appear as entries in the leaderboard, as associated with the LeaderboardScores.
 
-===LeaderboardScores===
+==LeaderboardScores==
 
 ''readonly int AGS2Client.LeaderboardScores[int index]''
 
