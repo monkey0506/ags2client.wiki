@@ -1,23 +1,22 @@
 AGS2Client isn't a plugin itself, but it does provide a common interface between plugins such as [http://www.adventuregamestudio.co.uk/forums/index.php?topic=44712.0 AGSteam] and [http://www.adventuregamestudio.co.uk/forums/index.php?topic=53077.0 AGSGalaxy]. The AGS2Client interface provides the following functions and properties for all supported game clients. (*Note that for [[Unified builds#disjoint builds|disjoint builds]],* 'AGS2Client' *will be replaced with the name of the plugin.*)
 
-#
 __TOC__
 
 ==Functions==
 
-### **GetAverageRateStat**
+===GetAverageRateStat===
 
 *float AGS2Client.GetAverageRateStat(const string name)*
 
 Returns the value of the average rate stat with the specified name.
 
-### **GetFloatStat**
+===GetFloatStat===
 
 *float AGS2Client.GetFloatStat(const string name)*
 
 Returns the value of the float stat with the specified name.
 
-### **GetIntStat**
+===GetIntStat===
 
 *int AGS2Client.GetIntStat(const string name)*
 
