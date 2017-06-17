@@ -1,3 +1,5 @@
+__NOTOC__
+
 AGS2Client isn't a plugin itself, but it does provide a common interface between plugins such as [http://www.adventuregamestudio.co.uk/forums/index.php?topic=44712.0 AGSteam] and [http://www.adventuregamestudio.co.uk/forums/index.php?topic=53077.0 AGSGalaxy]. The AGS2Client interface provides the following functions and properties for all supported game clients. (''Note that for [[Unified builds#disjoint builds|disjoint builds]],'' 'AGS2Client' ''will be replaced with the name of the plugin.'')
 
 =Functions=
