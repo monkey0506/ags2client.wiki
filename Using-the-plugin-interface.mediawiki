@@ -3,7 +3,7 @@ AGS2Client isn't a plugin itself, but it does provide a common interface between
 #
 __TOC__
 
-# **Functions**
+==Functions==
 
 ### **GetAverageRateStat**
 
