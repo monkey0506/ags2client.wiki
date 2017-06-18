@@ -131,3 +131,11 @@ Returns the score of the specified entry from the leaderboard. Indexes are from 
 =Client-specific functions and properties=
 
 The following functions and properties apply only to specific plugins. Consider using <code>#ifdef</code> around these in your game script to avoid having to change the scripts if disabling the plugin.
+
+==GOG Galaxy==
+
+===Initialize===
+
+''bool AGS2Client.Initialize(const string galaxyClientID, const string galaxyClientSecret)''
+
+Initializes the GOG Galaxy client with the client ID and client secret (given to you on the GOG Galaxy backend website). This must be called before you can use any other AGS2Client functions, so consider calling it in <code>game_start</code> or the <code>room_FirstLoad</code> of your first room that needs the plugin to be loaded.
