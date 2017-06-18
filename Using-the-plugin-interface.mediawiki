@@ -127,3 +127,7 @@ Returns the name of the specified entry from the leaderboard. Indexes are from z
 Returns the score of the specified entry from the leaderboard. Indexes are from zero to LeaderboardCount - 1.
 
 ''NOTE:'' You must call RequestLeaderboard to populate leaderboard data first.
+
+=Client-specific functions and properties=
+
+The following functions and properties apply only to specific plugins. Consider using `#ifdef` around these in your game script to avoid having to change the scripts if disabling the plugin.
