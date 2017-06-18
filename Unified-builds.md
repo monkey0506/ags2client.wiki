@@ -8,29 +8,20 @@ In addition to sharing the bulk of the plugin code, it is also possible for your
 
 Previously, the AGSteam plugin defined all of its functions and properties inside of the "AGSteam" struct, like:
 
-```
-#!c++
-AGSteam.SetAchievementAchieved("ACHIEVEMENT_01");
-```
+<pre><code>AGSteam.SetAchievementAchieved("ACHIEVEMENT_01");</code></pre>
 
 If you switched to the AGSGalaxy plugin, "AGSteam" would no longer be defined, and your game would fail to compile. This would lead to ugliness such as:
 
-```
-#!c++
-#ifdef AGSteam_VERSION
+<pre><code>#ifdef AGSteam_VERSION
 AGSteam.SetAchievementAchieved("ACHIEVEMENT_01");
 #endif
 #ifdef AGSGalaxy_VERSION
 AGSGalaxy.SetAchievementAchieved("ACHIEVEMENT_01");
-#endif
-```
+#endif</code></pre>
 
 Instead, with unified builds of both plugins, you could use, for both Steam and GOG Galaxy:
 
-```
-#!c++
-AGS2Client.SetAchievementAchieved("ACHIEVEMENT_01");
-```
+<pre><code>AGS2Client.SetAchievementAchieved("ACHIEVEMENT_01");</code></pre>
 
 You will still need to rebuild your project when changing between plugins, but you won't have to duplicate your calls to set achievements. Just make sure that on the Steamworks or GOG Galaxy backend websites that your achievements have the same name!
 
