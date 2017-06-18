@@ -130,7 +130,7 @@ Returns the score of the specified entry from the leaderboard. Indexes are from 
 
 ''NOTE:'' You must call RequestLeaderboard to populate leaderboard data first.
 
-=Client-specific functions and properties=
+=Client-specific functions and properties=<a name="Client-specific-functions-and-properties"></a>
 
 The following functions and properties apply only to specific plugins. Consider using <code>#ifdef</code> around these in your game script to avoid having to change the scripts if disabling the plugin.
 
