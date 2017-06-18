@@ -102,7 +102,7 @@ Returns the name of the currently loaded leaderboard, or <code>null</code> if no
 
 Returns whether the client is properly initialized. No other functions will work if the client has failed to initialize.
 
-''NOTE:'' Some clients require explicit initialization, while others do not. See [[#Client-specific-functions-and-properties|Client-specific functions and properties]] below for any special instructions on connecting to the client.
+''NOTE:'' Some clients require explicit initialization, while others do not. See [[Using the plugin interface#Client-specific-functions-and-properties|Client-specific functions and properties]] below for any special instructions on connecting to the client.
 
 ==LeaderboardCount==
 
