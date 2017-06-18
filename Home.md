@@ -20,4 +20,4 @@ Most common functions shared between game clients are accessible using the AGS2C
 
 ## Authoring an AGS2Client plugin
 
-As of this writing, there isn't much apparent need for any new AGS2Client plugins to be authored, but if you need examples of how to implement the interface, the [[AGSteamStub]] and [[AGSGalaxy]] plugins are open-source. Additionally, you may reference the [AGS2Client demo](https://github.com/monkey0506/ags2client_demo) project, though it has been **deprecated** and may not be compatible with the latest AGS2Client interface.
+As of this writing, there isn't much apparent need for any new AGS2Client plugins to be authored, but if you need examples of how to implement the interface, the [AGSteamStub](https://github.com/monkey0506/agsteamstub) and [AGSGalaxy](http://www.adventuregamestudio.co.uk/forums/index.php?topic=53077.0) plugins are open-source. Additionally, you may reference the [AGS2Client demo](https://github.com/monkey0506/ags2client_demo) project, though it has been **deprecated** and may not be compatible with the latest AGS2Client interface.
