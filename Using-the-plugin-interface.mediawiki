@@ -130,4 +130,4 @@ Returns the score of the specified entry from the leaderboard. Indexes are from 
 
 =Client-specific functions and properties=
 
-The following functions and properties apply only to specific plugins. Consider using `#ifdef` around these in your game script to avoid having to change the scripts if disabling the plugin.
+The following functions and properties apply only to specific plugins. Consider using <span style="background-color: #ddf5eb; border-style: dotted;">#ifdef</span> around these in your game script to avoid having to change the scripts if disabling the plugin.
