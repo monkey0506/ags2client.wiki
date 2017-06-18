@@ -114,7 +114,7 @@ Returns the number of entries populated in the current leaderboard. The maximum 
 
 ==LeaderboardNames==
 
-''readonly String AGS2Client.LeaderboardNames[int index]''
+''readonly String AGS2Client.LeaderboardNames<nowiki>[int index]</nowiki>''
 
 Returns the name of the specified entry from the leaderboard. Indexes are from zero to LeaderboardCount - 1.
 
@@ -124,7 +124,7 @@ Returns the name of the specified entry from the leaderboard. Indexes are from z
 
 ==LeaderboardScores==
 
-''readonly int AGS2Client.LeaderboardScores[int index]''
+''readonly int AGS2Client.LeaderboardScores<nowiki>[int index]</nowiki>''
 
 Returns the score of the specified entry from the leaderboard. Indexes are from zero to LeaderboardCount - 1.
 
