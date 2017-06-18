@@ -1,4 +1,4 @@
-AGS2Client isn't a plugin itself, but it does provide a common interface between plugins such as [http://www.adventuregamestudio.co.uk/forums/index.php?topic=44712.0 AGSteam] and [http://www.adventuregamestudio.co.uk/forums/index.php?topic=53077.0 AGSGalaxy]. The AGS2Client interface provides the following functions and properties for all supported game clients. (''Note that for [[Unified builds#Disjoint builds|disjoint builds]],'' 'AGS2Client' ''will be replaced with the name of the plugin.'')
+AGS2Client isn't a plugin itself, but it does provide a common interface between plugins such as [http://www.adventuregamestudio.co.uk/forums/index.php?topic=44712.0 AGSteam] and [http://www.adventuregamestudio.co.uk/forums/index.php?topic=53077.0 AGSGalaxy]. The AGS2Client interface provides the following functions and properties for all supported game clients. (''Note that for [[Unified builds#Disjoint builds|disjoint builds]],'' <code>AGS2Client</code> ''will be replaced with the name of the plugin.'')
 
 =Functions=
 
@@ -24,7 +24,7 @@ Returns the value of the int stat with the specified name.
 
 ''String AGS2Client.GetUserName()''
 
-Returns the user name registered by the client. May return a ''null'' String.
+Returns the user name registered by the client. May return a <code>null</code> String.
 
 ==IsAchievementAchieved==
 
@@ -36,17 +36,17 @@ Returns whether the achievement with the specified name has been achieved.
 
 ''void AGS2Client.RequestLeaderboard(const string leaderboardName, AGS2ClientScoresRequestType, int limit)''
 
-Requests for the client to load leaderboard data (asynchronously) for the leaderboard with the specified name. AGS2ClientScoresRequestType may be one of ''eAGS2ClientScoresRequestGlobal'', ''eAGS2ClientScoresRequestAroundUser'', or ''eAGS2ClientScoresRequestFriends''.
+Requests for the client to load leaderboard data (asynchronously) for the leaderboard with the specified name. <code>AGS2ClientScoresRequestType</code> may be one of <code>eAGS2ClientScoresRequestGlobal</code>, <code>eAGS2ClientScoresRequestAroundUser</code>, or <code>eAGS2ClientScoresRequestFriends</code>.
 
-''NOTE:'' This call is ''asynchronous'', so you probably won't be able to use the results right away. You can check the CurrentLeaderboardName to see if the leaderboard has been loaded (possibly from ''repeatedly_execute'', if you need to know as soon as it's loaded to populate a GUI).
+''NOTE:'' This call is ''asynchronous'', so you probably won't be able to use the results right away. You can check the CurrentLeaderboardName to see if the leaderboard has been loaded (possibly from <code>repeatedly_execute</code>, if you need to know as soon as it's loaded to populate a GUI).
 
-''NOTE:'' The enum ''AGS2ClientScoresRequestType'' may be named differently on [[Unified builds#Disjoint builds|disjoint plugin builds]], but you typically shouldn't need to reference the name of the enum in your scripts anyway.
+''NOTE:'' The enum <code>AGS2ClientScoresRequestType</code> and its values may be named differently on [[Unified builds#Disjoint builds|disjoint plugin builds]]. Autocomplete should provide you with an appropriate list of values based on your choice of plugin.
 
 ==ResetAchievement==
 
 ''bool AGS2Client.ResetAchievement(const string name)''
 
-Resets the achievement with the specified name. Returns ''false'' if there was an error returned by the client.
+Resets the achievement with the specified name. Returns <code>false</code> if there was an error returned by the client.
 
 ==ResetStatsAndAchievements==
 
@@ -58,31 +58,31 @@ Resets all stats and achievements for the currently logged in user. Be sure to t
 
 ''bool AGS2Client.SetAchievementAchieved(const string name)''
 
-Sets the achievement with the specified name as "achieved". Returns ''false'' if there was an error returned by the client.
+Sets the achievement with the specified name as "achieved". Returns <code>false</code> if there was an error returned by the client.
 
 ==SetFloatStat==
 
 ''bool AGS2Client.SetFloatStat(const string name, float value)''
 
-Sets the value of the float stat with the specified name. Returns ''false'' if there was an error returned by the client.
+Sets the value of the float stat with the specified name. Returns <code>false</code> if there was an error returned by the client.
 
 ==SetIntStat==
 
 ''bool AGS2Client.SetIntStat(const string name, int value)''
 
-Sets the value of the int stat with the specified name. Returns ''false'' if there was an error returned by the client.
+Sets the value of the int stat with the specified name. Returns <code>false</code> if there was an error returned by the client.
 
 ==UpdateAverageRateStat==
 
 ''bool AGS2Client.UpdateAverageRateStat(const string name, float countThisSession, float sessionLength)''
 
-Updates the average rate stat with the specified name with the specified session data. Returns ''false'' if there was an error returned by the client.
+Updates the average rate stat with the specified name with the specified session data. Returns <code>false</code> if there was an error returned by the client.
 
 ==UploadScore==
 
 ''bool AGS2Client.UploadScore(int score)''
 
-Uploads the specified score to your game's leaderboards. Returns ''false'' if there was an error returned by the client.
+Uploads the specified score to your game's leaderboards. Returns <code>false</code> if there was an error returned by the client.
 
 =Properties=
 
@@ -90,7 +90,7 @@ Uploads the specified score to your game's leaderboards. Returns ''false'' if th
 
 ''readonly String AGS2Client.CurrentLeaderboardName''
 
-Returns the name of the currently loaded leaderboard, or ''null'' if no leaderboard has been loaded.
+Returns the name of the currently loaded leaderboard, or <code>null</code> if no leaderboard has been loaded.
 
 ''NOTE:'' You must call RequestLeaderboard to populate leaderboard data first.
 
@@ -101,6 +101,8 @@ Returns the name of the currently loaded leaderboard, or ''null'' if no leaderbo
 ''readonly bool AGS2Client.Initialized''
 
 Returns whether the client is properly initialized. No other functions will work if the client has failed to initialize.
+
+''NOTE:'' Some clients require explicit initialization, while others do not. See [[#Client-specific-functions-and-properties|Client-specific functions and properties]] below for any special instructions on connecting to the client.
 
 ==LeaderboardCount==
 
