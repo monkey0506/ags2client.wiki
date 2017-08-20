@@ -139,7 +139,7 @@ Returns the score of the specified entry from the leaderboard. Indexes are from 
 =Client-specific functions and properties=
 <a name="Client-specific-functions-and-properties"></a>
 
-The following functions and properties apply only to specific plugins. Consider using <code>#ifdef</code> around these in your game script to avoid having to change the scripts if disabling the plugin.
+The following functions and properties apply only to specific plugins. Consider using <code>#ifdef</code> around these in your game script to avoid having to change the scripts if disabling the plugin. (''NOTE: These functions are always available to [https://github.com/monkey0506/ags2clientstub ags2clientstub], which ensures it works with all AGS2Client plugins.'') 
 
 ==GOG Galaxy==
 
