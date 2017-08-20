@@ -8,6 +8,12 @@ AGS2Client isn't a plugin itself, but it does provide a common interface between
 
 Returns the value of the average rate stat with the specified name.
 
+==GetCurrentGameLanguage==
+
+''String AGS2Client.GetCurrentGameLanguage()''
+
+Returns the current game language from the client.
+
 ==GetFloatStat==
 
 ''float AGS2Client.GetFloatStat(const string name)''
